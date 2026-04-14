@@ -1,0 +1,65 @@
+{
+  "phase": "01",
+  "phase_name": "foundation",
+  "timestamp": "2026-04-14T00:00:00Z",
+  "areas_completed": ["Visual direction", "Homepage structure"],
+  "areas_remaining": ["Interaction feel"],
+  "decisions": {
+    "Visual direction": [
+      {
+        "question": "What overall visual mood should the site lean into?",
+        "answer": "Hopeful editorial",
+        "options_presented": ["Hopeful editorial", "Urgent action", "Clean utility", "You decide"]
+      },
+      {
+        "question": "What kind of brand personality should the visuals have within that hopeful direction?",
+        "answer": "Elegant and heartfelt",
+        "options_presented": ["Elegant and heartfelt", "Friendly and community-led", "Bold and campaign-like", "You decide"]
+      },
+      {
+        "question": "What color direction should that hopeful, heartfelt look use?",
+        "answer": "Soft dusk palette",
+        "options_presented": ["Soft dusk palette", "Bright optimistic palette", "High-contrast rescue palette", "You decide"]
+      },
+      {
+        "question": "What should the visual emphasis be in the hero and first screen?",
+        "answer": "Large emotional dog imagery",
+        "options_presented": ["Large emotional dog imagery", "Search-first interface", "Split focus", "You decide"]
+      },
+      {
+        "question": "What typography style should support that premium, heartfelt feel?",
+        "answer": "Elegant editorial mix",
+        "options_presented": ["Elegant editorial mix", "Modern sans only", "Soft rounded mix", "You decide"]
+      },
+      {
+        "question": "How styled should the surfaces and cards feel?",
+        "answer": "Layered premium surfaces",
+        "options_presented": ["Layered premium surfaces", "Flat minimal surfaces", "Highly glossy surfaces", "You decide"]
+      },
+      {
+        "question": "How should the site balance realism vs illustration?",
+        "answer": "Mostly real photography",
+        "options_presented": ["Mostly real photography", "Balanced photo and illustration", "Illustration-led", "You decide"]
+      }
+    ],
+    "Homepage structure": [
+      {
+        "question": "What should the homepage prioritize above the fold?",
+        "answer": "Emotional story first",
+        "options_presented": ["Emotional story first", "Search/report first", "Balanced split", "You decide"]
+      },
+      {
+        "question": "What should be the primary action in that first screen?",
+        "answer": "Start searching",
+        "options_presented": ["Start searching", "Report a dog", "Dual equal actions", "You decide"]
+      },
+      {
+        "question": "What content blocks should come right after the hero?",
+        "answer": "Quick actions + trust signals",
+        "options_presented": ["Quick actions + trust signals", "Success stories next", "Search preview next", "You decide"]
+      }
+    ]
+  },
+  "deferred_ideas": [],
+  "canonical_refs": []
+}
